@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live AI Voice Demo</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background-color: #09090b; /* matches the dark theme */
+        }
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- The allow="microphone" part is CRITICAL so the AI voice can hear them! -->
+    <iframe 
+        src="https://ais-pre-43icqpebwfonmabgvptxh3-135149066249.us-west2.run.app" 
+        allow="microphone" 
+        title="AI Voice Demo">
+    </iframe>
+</body>
+</html>
